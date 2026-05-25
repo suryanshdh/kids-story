@@ -1,0 +1,8 @@
+{
+  "name": "Kahani Pitara",
+  "description": "Interactive Hindi audio stories for kids aged 3-7 to teach discipline, safety, and healthy life habits through engaging Indian characters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

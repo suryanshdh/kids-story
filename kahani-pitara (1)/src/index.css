@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Inter:wght@300..800&family=Noto+Sans+Devanagari:wght@300..800&family=Lora:ital,wght@0,400..700;1,400..700&family=Noto+Serif+Devanagari:wght@400..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Fredoka", "Noto Sans Devanagari", sans-serif;
+  --font-serif: "Lora", "Noto Serif Devanagari", Georgia, serif;
+}
+
+body {
+  background-color: #FDFBF7; /* Sleek warm ivory background */
+  color: #292524; /* Stone 800-like gentle charcoal */
+  font-family: var(--font-sans);
+}
+
+/* Beautiful child-friendly sleek customized styling */
+.sleek-card {
+  background-color: #ffffff;
+  border: 1px solid #e7e5e4; /* Stone-200 */
+  box-shadow: 0 10px 30px -10px rgba(120, 110, 90, 0.15);
+}
+
+.child-card {
+  box-shadow: 0 4px 20px -2px rgba(120, 110, 90, 0.12);
+  border: 1px solid #e7e5e4;
+}
+
+.child-btn {
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.child-btn:active {
+  transform: scale(0.98);
+}
+
+/* Beautiful speech bubbles with a sleek look */
+.speech-bubble {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #e7e5e4;
+}
+
+/* Highlighting dialogue read-aloud with an elegant tint */
+.spoken-highlight {
+  background-color: #fef3c7; /* Amber 100 soft warm highlight */
+  border-radius: 4px;
+  padding: 2px 4px;
+  transition: background-color 0.3s ease;
+}
